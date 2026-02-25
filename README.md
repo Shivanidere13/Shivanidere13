@@ -39,10 +39,13 @@ Outerwear categories contributed the highest share of revenue.
 A small group of products drove a large portion of total sales (Pareto trend observed).
 
 # 2️⃣ Swiggy Data Analysis (Excel Project)
+
 Project Overview
+
 This project focuses on analyzing Swiggy food delivery data using Microsoft Excel to understand sales performance, customer behavior, and city-wise trends.
 
 📊 Dashboard Preview
+
 <img width="840" height="510" alt="dashboard swiggy" src="https://github.com/user-attachments/assets/83b68530-30df-4deb-8111-17a4336534e8" />
 
 🔍 Key Insights
@@ -54,6 +57,7 @@ Peak ordering time slots were identified.
 A few restaurants consistently outperformed others in revenue contribution.
 
 3️⃣ Meta Ads Performance Dashboard (Power BI)
+
 📌 Project Overview
 
 This project analyzes Meta ad campaign performance across the marketing funnel — from impressions to conversions — to evaluate ROI and engagement effectiveness.
