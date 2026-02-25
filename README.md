@@ -38,7 +38,7 @@ Outerwear categories contributed the highest share of revenue.
 
 A small group of products drove a large portion of total sales (Pareto trend observed).
 
-# 2️⃣ Swiggy Data Analysis (Excel Project)
+ 2️⃣ Swiggy Data Analysis (Excel Project)
 
 Project Overview
 
